@@ -1,7 +1,7 @@
 # glottolog-distances
 
 Julia script to compute all between-languages great circle distances
-in Glottolog.
+in [Glottolog](https://glottolog.org/).
 
 Version 5.4 of Glottolog is used (the latest version at the time of
 this writing). Other versions can be used by a trivial modification
