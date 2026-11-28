@@ -33,13 +33,13 @@ slow execution is probably not an issue in practice.
 ## Output
 
 There are 8,312 languages with geographical coordinates in Glottolog
-(version 5.4). Thus there are 69,081,032 distances to compute. The results
-are serialized by default into file `glottolog-distances.csv`. This
-is about 2.7 GB large (!) and so is gitignored. Smaller subsets are
+(version 5.4). Thus there are 69,081,032 distances to compute. The output
+is written by default into file `glottolog-distances.csv`. This
+is about 2.7 GB large (!) and so is .gitignored. Smaller subsets are
 provided for convenience:
 
 - `glottolog-distances-under1000km.csv.gz`: all distances at most 1000 kilometres, as a gzipped CSV file
-- `glottolog-distances-500closest.csv.gz`: distances to the the 500 nearest neighbours, as a gzipped CSV file
+- `glottolog-distances-500closest.csv.gz`: distances to the 500 nearest neighbours, as a gzipped CSV file
 
 
 ## Output format
@@ -57,7 +57,7 @@ The output is a `DataFrame` with the following columns:
 Once the distances have been computed, they can be read into a Julia
 session, e.g.:
 
-```{julia}
+```julia
 using CSV, DataFrames
 distances = CSV.read("../glottolog-distances.csv", DataFrame)
 dist500 = CSV.read("../glottolog-distances-500closest.csv.gz", DataFrame)
