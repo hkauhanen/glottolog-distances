@@ -1,7 +1,8 @@
 # Computes great-circle distances between every pair of languages in
 # Glottolog (for which latitudes and longitudes exist).
 #
-# Based on an earlier script for the equivalent procedure in Grambank.
+# Based on an earlier script for the equivalent procedure in Grambank,
+# https://github.com/hkauhanen/grambank-distances.
 #
 # Assumes a spherical Earth of radius 6,371 km.
 #
@@ -70,7 +71,7 @@ end
 langfile = tempname()
 
 
-# obtain Grambank language data
+# obtain Glottolog language data
 tmpfile = tempname()
 gb = download(
               "https://zenodo.org/records/24104033/files/glottolog_languoid.csv.zip?download=1",
